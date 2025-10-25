@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook",
+    "price": 1000.00,
+    "imagen": "../../public/img/notebook.png",
+    "category": "Tecnología"
+  },
+  {
+    "id": 2,
+    "name": "Auriculares Inalámbricos",
+    "price": 200.50,
+    "imagen": "../../public/img/auriculares.png",
+    "category": "Tecnología"
+  },
+  {
+    "id": 3,
+    "name": "Mouse",
+    "price": 50.99,
+    "imagen": "../../public/img/mouse.jpg",
+    "category": "Tecnología"
+  },
+  {
+    "id": 4,
+    "name": "Monitor Curvo",
+    "price": 350.00,
+    "imagen": "../../public/img/monitorcurvo.jpg",
+    "category": "Tecnología"
+  },
+  {
+    "id": 5,
+    "name": "Detergente Concentrado",
+    "price": 8.75,
+    "imagen": "../../public/img/detergente.jpg",
+    "category": "Limpieza"
+  },
+  {
+    "id": 6,
+    "name": "Limpiador Multiusos Citrus",
+    "price": 4.25,
+    "imagen": "../../public/img/limpiador.webp",
+    "category": "Limpieza"
+  },
+  {
+    "id": 7,
+    "name": "Paquete de Toallas Húmedas (50u)",
+    "price": 3.99,
+    "imagen": "../../public/img/toallas.webp",
+    "category": "Limpieza"
+  },
+  {
+    "id": 8,
+    "name": "Caja de Leche Entera (1L)",
+    "price": 1.99,
+    "imagen": "../../public/img/leche.webp",
+    "category": "Alimentos"
+  },
+  {
+    "id": 9,
+    "name": "Arroz Blanco (1Kg)",
+    "price": 2.50,
+    "imagen": "../../public/img/arroz.webp",
+    "category": "Alimentos"
+  },
+  {
+    "id": 10,
+    "name": "Café Tostado Premium (500g)",
+    "price": 12.00,
+    "imagen": "../../public/img/cafe.webp",
+    "category": "Alimentos"
+  },
+  {
+    "id": 11,
+    "name": "Pack de 6 Huevos Frescos",
+    "price": 3.40,
+    "imagen": "../../public/img/huevos.webp",
+    "category": "Alimentos"
+  },
+  {
+    "id": 12,
+    "name": "Tableta de Chocolate Negro",
+    "price": 2.90,
+    "imagen": "../../public/img/chocolate.jpg",
+    "category": "Alimentos"
+  }
+]
